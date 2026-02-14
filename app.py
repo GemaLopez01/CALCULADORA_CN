@@ -3,7 +3,8 @@ def menu ():
     print("1. Sumar")
     print("2. Restar")
     print("3. División")
-    print("4. Salir")
+    print("4. Multiplicación")
+    print("5. Salir")
 
     op = input("Ingrese su opción: ")
 
@@ -18,6 +19,8 @@ def restar (num1, num2):
 def division (num1, num2):
     return num1 / num2
 
+def mult (num1, num2):
+    return num1 * num2
 
 if __name__ == "__main__":
     print ("***C A L C U L A D O R A ***")
@@ -46,9 +49,17 @@ if __name__ == "__main__":
 
         resultado = round (division(num1, num2), 2)
 
-        print(f"La resta de {num1} / {num2} = {resultado}")
+        print(f"La división de {num1} / {num2} = {resultado}")
 
     elif op == "4":
+        num1 = int(input("Ingrese el 1er número: "))
+        num2 = int(input("Ingrese el 2do número: "))
+
+        resultado = round (mult(num1, num2), 2)
+
+        print(f"La Multiplicación de {num1} x {num2} = {resultado}")
+
+    elif op == "5":
         print("Saliendo del programa...")
 
     else:
