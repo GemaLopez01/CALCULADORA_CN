@@ -47,9 +47,12 @@ if __name__ == "__main__":
         num1 = int(input("Ingrese el 1er número: "))
         num2 = int(input("Ingrese el 2do número: "))
 
-        resultado = round (division(num1, num2), 2)
+        try:
+            resultado = round(division(num1, num2), 2)
+            print(f"La división de {num1} / {num2} = {resultado}")
+        except ZeroDivisionError:
+            print("Error: No se puede dividir entre 0.")
 
-        print(f"La división de {num1} / {num2} = {resultado}")
 
     elif op == "4":
         num1 = int(input("Ingrese el 1er número: "))
